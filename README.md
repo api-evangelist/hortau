@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Hortau provides precision irrigation management solutions for growers in Canada and the United States. Their platform combines soil moisture sensors, data analytics, and cloud services to help farmers optimize water usage, improve crop yields, and reduce operational costs. Hortau’s technology is used across a range of agricultural operations, from small family farms to large commercial growers, delivering real‑time insights and actionable recommendations for sustainable irrigation practices.
+Hortau provides precision irrigation management solutions for growers in Canada and the USA. Founded in 2002, the company offers real‑time soil tension sensor data via a mobile app, enabling optimized water and fertilizer application, automated irrigation scheduling, and detailed field analytics to improve crop yield and resource efficiency.
 
-**Areas:** Agriculture · Irrigation · Water Management · Precision Farming · SaaS
+**Areas:** Agriculture · Irrigation · Sensors · Precision Farming · Water Management
 
 ## Hortau on APIs.io
 
 Everything profiled for Hortau is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hortau/](https://apis.io/providers/hortau/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Hortau Platform API](https://apis.io/apis/hortau/hortau-platform-api/) — Hortau provides a platform for precision irrigation data; the API is referenced but no machine‑readable contract was found.
 
 ### Published properties
 
@@ -92,25 +96,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 5.5** — minimal · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 7.7** — minimal · rubric 0.27.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 4.8 |
+| Operational transparency | 5.3 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 8.5 |
+| Access clarity | 10.5 |
 
-**Agent readiness 0.7** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -129,12 +133,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
-| Unattended Agent Grants | na |
 
-**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hortau/](https://apis.io/providers/hortau/).
 
